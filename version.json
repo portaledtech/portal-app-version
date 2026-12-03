@@ -7,9 +7,9 @@
     "message": "Uma nova versão do aplicativo está disponível com melhorias e correções."
   },
   "ios": {
-    "latestPublishedVersion": "22.0.0",
-    "latestBuildNumber": 122,
-    "forceUpdate": false,
+    "latestPublishedVersion": "27.0.1",
+    "latestBuildNumber": 130,
+    "forceUpdate": true,
     "storeUrl": "https://apps.apple.com/br/app/portal-concursos/id6741777581",
     "message": "Uma nova versão do aplicativo está disponível com melhorias e correções."
   }
