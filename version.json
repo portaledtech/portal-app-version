@@ -1,8 +1,8 @@
 {
   "android": {
-    "latestPublishedVersion": "24.0.0",
-    "latestBuildNumber": 93,
-    "forceUpdate": false,
+    "latestPublishedVersion": "29.0.0",
+    "latestBuildNumber": 99,
+    "forceUpdate": true,
     "storeUrl": "https://play.google.com/store/apps/details?id=br.com.cursosdoportal.app",
     "message": "Uma nova versão do aplicativo está disponível com melhorias e correções."
   },
